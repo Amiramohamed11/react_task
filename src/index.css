@@ -1,0 +1,63 @@
+body {
+  background-color: hsl(218, 23%, 16%);
+  font-family: "Manrope", sans-serif;
+  color: hsl(193, 38%, 86%);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background-color: hsl(217, 19%, 24%);
+  text-align: center;
+  border-radius: 15px;
+  padding: 40px 30px 60px;
+  position: relative;
+  width: 500px;
+  max-width: 90%;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+}
+.advice-id {
+  color: hsl(150, 100%, 66%);
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+.advice-text {
+  font-size: 28px;
+  line-height: 1.5;
+  margin: 25px 0;
+}
+.divider {
+  width: 100%;
+  margin-bottom: 25px;
+}
+.dice-btn {
+  background-color: hsl(150, 100%, 66%);
+  border: none;
+  border-radius: 50%;
+  padding: 20px;
+  cursor: pointer;
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: box-shadow 0.3s ease;
+}
+.dice-btn:hover {
+  box-shadow: 0 0 30px hsl(150, 100%, 66%);
+}
+@media (max-width: 600px) {
+  .card {
+    width: 90%;
+    padding: 30px 20px 60px;
+  }
+  .advice-text {
+    font-size: 22px;
+  }
+}
